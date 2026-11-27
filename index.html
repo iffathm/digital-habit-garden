@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Habit Garden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <h2>🌷 Bloom</h2>
+        <p class="tagline">Grow a little every day</p>
+
+        <nav>
+            <a class="active" href="#dashboard">🏡 My Garden</a>
+            <a href="#habits">🌱 My Habits</a>
+            <a href="#progress">📊 My Progress</a>
+        </nav>
+
+        <div class="sidebar-note">
+            <span>🌼</span>
+            <p>Small steps create beautiful changes.</p>
+        </div>
+    </aside>
+
+    <main id="dashboard">
+        <header>
+            <div>
+                <p class="eyebrow">YOUR LITTLE SPACE TO GROW</p>
+                <h1>Hello, Gardener! 🌿</h1>
+                <p class="subtitle">Every little effort makes a difference.</p>
+            </div>
+            <div class="date-card" id="todayDate"></div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>🌸</span>
+                <p>Today's progress</p>
+                <h2 id="progressPercent">0%</h2>
+            </div>
+            <div class="stat-card">
+                <span>🔥</span>
+                <p>Current streak</p>
+                <h2 id="streakCount">0 days</h2>
+            </div>
+            <div class="stat-card">
+                <span>🌿</span>
+                <p>Completed habits</p>
+                <h2 id="completedCount">0 / 0</h2>
+            </div>
+        </section>
+
+        <section class="garden-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">WATCH YOURSELF GROW</p>
+                    <h2>My Little Garden</h2>
+                </div>
+                <span class="garden-label">🌷 Growing every day</span>
+            </div>
+
+            <div class="garden" id="garden">
+                <div class="garden-message">
+                    🌱<br>
+                    Your garden is waiting to bloom!
+                </div>
+            </div>
+            <p class="garden-tip" id="gardenTip">
+                Complete your habits and watch your garden grow.
+            </p>
+        </section>
+
+        <section class="habits-section" id="habits">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR DAILY ROUTINE</p>
+                    <h2>Today's Habits</h2>
+                </div>
+                <button class="add-btn" id="addHabitBtn">+ Add Habit</button>
+            </div>
+
+            <div class="habit-list" id="habitList"></div>
+        </section>
+
+        <section class="progress-section" id="progress">
+            <h2>Your Daily Growth 🌼</h2>
+            <div class="progress-track">
+                <div class="progress-fill" id="progressBar"></div>
+            </div>
+            <p id="progressMessage">Your journey begins with one small step.</p>
+        </section>
+
+        <footer>
+            Made with 🌷 and little steps · Digital Habit Garden
+        </footer>
+    </main>
+</div>
+
+<div class="modal hidden" id="habitModal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeModal">×</button>
+        <h2>Plant a New Habit 🌱</h2>
+        <p>What would you like to grow today?</p>
+
+        <input id="habitName" type="text"
+               placeholder="Example: Read for 20 minutes">
+
+        <select id="habitIcon">
+            <option value="🌻">🌻 Sunflower</option>
+            <option value="🌷">🌷 Tulip</option>
+            <option value="🌱">🌱 Seedling</option>
+            <option value="🌼">🌼 Daisy</option>
+            <option value="🌳">🌳 Tree</option>
+            <option value="🍀">🍀 Clover</option>
+        </select>
+
+        <button class="save-btn" id="saveHabit">Plant Habit</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,13 @@
+
+# Ignore executable files
+*.exe
+
+# Ignore object files
+*.o
+*.obj
+
+# Ignore compiled output
+*.out
+
+# Ignore temporary files
+*.tmp
